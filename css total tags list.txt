@@ -3,43 +3,41 @@ What is CSS?
 ===================================
 1. CSS Selectors (Important!):-
 ================================
-| Selector              | Meaning                                   |
 
-| --------------------- | ----------------------------------------- |
 
-| `*`   --------------> | Universal selector (selects all elements) |
+ `*`   -------------->  Universal selector (selects all elements) 
 
-| `element`---------->  | Selects tag (ex: `p`, `h1`)               |
+`element`---------->  Selects tag (ex: `p`, `h1`)               
 
-| `.class`----------->  | Selects elements with class               |
+ `.class`----------->   Selects elements with class               
 
-| `#id`  ------------>  | Selects element with specific ID          |
+ `#id`  ------------>   Selects element with specific ID          
 
-| `element1 element2`-->| Descendant selector                       |
+ `element1 element2`----> Descendant selector                       
 
-| `element1 > element2` | Direct child                              |
+ `element1 > element2`----> Direct child                              
 
-| `element1 + element2` | Immediate next sibling                    |
+`element1 + element2`------>Immediate next sibling                   
 
-| `element1 ~ element2` | All siblings                              |
+ `element1 ~ element2`------->All siblings                              
 
-| `[attribute]`-------> | Elements with attribute                   |
+`[attribute]`-------> Elements with attribute                   
 
-| `:hover`  -------->   | Mouse hover                               |
+`:hover`  -------->    Mouse hover                               
 
-| `:active`  -------->  | Active state                              |
+`:active`  -------->   Active state                              
 
-| `:focus`   -------->  | When input is focused                     |
+ `:focus`   -------->   When input is focused                     
 
-| `:checked`  ------->  | Checked radio / checkbox                  |
+ `:checked`  ------->   Checked radio / checkbox                  
 
-| `:disabled`  ------>  | Disabled input                            |
+ `:disabled`  ------>   Disabled input                            
 
-| `:first-child` -----> | First child element                       |
+ `:first-child` ----->  First child element                       
 
-| `:last-child`------>  | Last child                                |
+ `:last-child`------>   Last child                                
 
-| `:nth-child(n)`---->  | Select specific child                     |
+| `:nth-child(n)`---->   Select specific child                     |
 
 
 --------------------------------------------------------------------------------------------------
@@ -354,3 +352,4 @@ CSS SELECTORS ==>
         small laptop --> 900 to 1200px
         Desktop --> 1200+ px        
        ------------------------------------------------------------------------------------------------------------------------
+
